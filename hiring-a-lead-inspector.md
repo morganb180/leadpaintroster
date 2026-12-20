@@ -53,6 +53,7 @@ Browse Lead Paint Roster by state: New Jersey, New York or Massachusetts. Every 
 
 ## Related guides
 
+- [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): What an inspection checks, how testing works, home test kits vs certified pros, and cost.
 - [Lead paint inspection and abatement cost](https://leadpaintroster.com/lead-inspection-cost/): National inspection and removal ranges, plus an estimate tool.
 - [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): Which test finds lead paint and which finds lead hazards.
 - [Lead paint rules by state](https://leadpaintroster.com/lead-paint-rules-by-state/): Landlord lead rules in New Jersey, New York City and Massachusetts.

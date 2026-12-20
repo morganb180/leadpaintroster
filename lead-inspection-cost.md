@@ -47,6 +47,7 @@ Only if you tick it. The estimate tool treats a clearance re-test after work as 
 
 ## Related guides
 
+- [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): What an inspection checks, how testing works, home test kits vs certified pros, and cost.
 - [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/): Questions to ask, certification checks and typical cost.
 - [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): Which test finds lead paint and which finds lead hazards.
 - [Lead paint rules by state](https://leadpaintroster.com/lead-paint-rules-by-state/): Landlord lead rules in New Jersey, New York City and Massachusetts.

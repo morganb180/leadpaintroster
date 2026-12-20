@@ -70,7 +70,7 @@ Hire a certified professional. There are two main services ([EPA](https://www.ep
 * **Lead-based paint inspection:** tells you whether there is lead-based paint and where it is. It does not tell you whether it is a hazard right now.
 * **Risk assessment:** tells you whether there are lead hazards from paint, dust or soil, and what to do about them.
 
-Our [inspection vs risk assessment guide](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/) explains which one fits your situation, and the [lead inspection cost guide](https://leadpaintroster.com/lead-inspection-cost/) covers pricing. EPA's Lead-Based Paint Professional Locator and the National Lead Information Center (1-800-424-5323) can help you find certified pros ([EPA](https://www.epa.gov/lead/lead-abatement-inspection-and-risk-assessment)).
+Our [inspection vs risk assessment guide](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/) explains which one fits your situation, our [lead paint inspection guide](https://leadpaintroster.com/lead-paint-inspection/) covers what happens during an inspection and how testing works, and the [lead inspection cost guide](https://leadpaintroster.com/lead-inspection-cost/) covers pricing. EPA's Lead-Based Paint Professional Locator and the National Lead Information Center (1-800-424-5323) can help you find certified pros ([EPA](https://www.epa.gov/lead/lead-abatement-inspection-and-risk-assessment)).
 
 ## How to lower the risk while you live there
 

@@ -12,6 +12,7 @@ Plain-language guides for landlords, owners, buyers and parents hiring a certifi
 - [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/): Typical national costs for lead paint inspection and removal, with an estimate tool.
 - [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/): Plain-language summary of lead paint inspection rules in New Jersey, New York City and Massachusetts.
 - [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/): Checklist for hiring a certified lead inspector or risk assessor.
+- [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): What a lead paint inspection checks, how testing works, home test kits vs certified pros, and cost.
 - [What is lead paint](https://leadpaintroster.com/what-is-lead-paint/): What lead-based paint is, which homes have it, when it becomes a hazard and how to find out.
 - [NJ rental lead inspection law](https://leadpaintroster.com/nj-lead-paint-inspection-law/): Who must inspect, when, what it costs, and what happens if hazards are found under P.L.2021, c.182.
 - [NYC Local Law 1](https://leadpaintroster.com/nyc-local-law-1-lead-paint/): What NYC's lead paint law requires: annual notices, XRF testing, turnover work, safe work practices and penalties.

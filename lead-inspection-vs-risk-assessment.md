@@ -43,6 +43,7 @@ A national HomeAdvisor guide puts a lead paint inspection at $239-$437 (about $3
 
 ## Related guides
 
+- [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): What an inspection checks, how testing works, home test kits vs certified pros, and cost.
 - [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/): Questions to ask, certification checks and typical cost.
 - [Lead paint inspection and abatement cost](https://leadpaintroster.com/lead-inspection-cost/): National inspection and removal ranges, plus an estimate tool.
 - [Lead paint rules by state](https://leadpaintroster.com/lead-paint-rules-by-state/): Landlord lead rules in New Jersey, New York City and Massachusetts.
