@@ -48,6 +48,7 @@ Massachusetts listings are grouped [by county](https://leadpaintroster.com/ma/).
 * [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/)
 * [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/)
 * [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
+* [Lead paint disclosure and the buyer's 10-day window](https://leadpaintroster.com/lead-paint-disclosure/)
 * [All guides, including local hiring guides](https://leadpaintroster.com/guides/)
 
 [Get free quotes](https://leadpaintroster.com/quotes/)
