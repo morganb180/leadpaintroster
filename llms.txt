@@ -15,7 +15,7 @@ Lead Paint Roster is for landlords, tenants, buyers and parents who need a certi
 ## Guides
 - [All guides](https://leadpaintroster.com/guides/): topic guides plus 87 local hiring guides
 - [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/)
-- [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/)
+- [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/): national HomeAdvisor ranges: lead paint inspection $239-$437 (about $338), removal/abatement $1,478-$5,520 (about $3,499); what drives cost (inspection vs. risk assessment vs. dust-wipe clearance, XRF vs. lab samples, home size and age), an estimate tool and 7 FAQs
 - [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/)
 - [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
 - [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): what an inspection checks, testing methods, home test kits vs certified pros, cost
