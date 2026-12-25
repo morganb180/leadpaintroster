@@ -6,7 +6,7 @@ canonical: https://leadpaintroster.com/lead-inspection-cost/
 
 # Lead paint inspection and abatement cost
 
-Last updated 2026-12-24. Cost ranges are the national HomeAdvisor figures already used on this site; testing and clearance facts are checked against the official sources listed at the end of this page.
+Last updated 2026-12-25. Cost ranges are the national HomeAdvisor figures already used on this site; testing and clearance facts are checked against the official sources listed at the end of this page.
 
 Reviewed by Lead Paint Roster staff
 
@@ -29,7 +29,7 @@ A national HomeAdvisor guide puts a lead paint inspection at $239-$437 (about $3
 | Lead paint inspection | $239-$437, average about $338 ([HomeAdvisor lead paint inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-toxic-lead/)) |
 | Lead paint removal / abatement | $1,478-$5,520, average about $3,499 ([HomeAdvisor lead paint removal cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-toxic-lead/)) |
 
-National figures, not local quotes. Large homes and multi-unit buildings cost more. HomeAdvisor does not publish a separate range here for a risk assessment or for clearance testing, so ask for those to be quoted separately.
+National figures, not local quotes. Large homes and multi-unit buildings cost more. HomeAdvisor's published ranges here cover a lead paint inspection and lead paint removal / abatement, so ask for a risk assessment or clearance testing to be quoted separately.
 
 ## Inspection vs. risk assessment vs. clearance testing: what are you paying for?
 

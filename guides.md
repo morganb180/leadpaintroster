@@ -8,7 +8,7 @@ canonical: https://leadpaintroster.com/guides/
 
 Plain-language guides for landlords, owners, buyers and parents hiring a certified lead paint pro. Each guide links its official sources.
 
-- [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): The difference between a lead-based paint inspection and a lead risk assessment.
+- [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): Side-by-side comparison of a lead-based paint inspection and a risk assessment, which one you need, and 7 homeowner FAQs.
 - [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/): National cost ranges for lead paint inspection and removal, what drives cost, and an estimate tool.
 - [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/): Plain-language summary of lead paint inspection rules in New Jersey, New York City and Massachusetts.
 - [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/): Checklist for hiring a certified lead inspector or risk assessor.
@@ -19,7 +19,7 @@ Plain-language guides for landlords, owners, buyers and parents hiring a certifi
 - [Massachusetts Lead Law](https://leadpaintroster.com/massachusetts-lead-law/): When MA homes must be deleaded, interim control, Letters of Compliance, sale notices and the deleading tax credit.
 - [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/): Official grant, loan and tax credit programs that help pay for lead testing and removal in NJ, NYC, NY and MA.
 - [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/): What sellers and landlords must disclose about lead in pre-1978 homes, and how the buyer's 10-day inspection period works.
-- [RRP vs abatement](https://leadpaintroster.com/rrp-vs-lead-abatement/): How EPA renovation (RRP) work differs from lead abatement, who must be certified, and which one your job needs.
+- [RRP vs abatement](https://leadpaintroster.com/rrp-vs-lead-abatement/): How EPA renovation (RRP) work differs from lead abatement, side-by-side comparison, who must be certified, which one your job needs, and 7 homeowner FAQs.
 - [Lead clearance testing](https://leadpaintroster.com/lead-clearance-testing/): How dust-wipe clearance works after lead abatement or repairs, the current EPA clearance levels, and who can test.
 - [NJ lead-safe vs lead-free](https://leadpaintroster.com/nj-lead-safe-vs-lead-free-certificate/): The difference between New Jersey's 2-year lead-safe certificate and a lead-free certification, and how to get each.
 - [Pre-1978 housing by county](https://leadpaintroster.com/pre-1978-housing-by-county/): Census data on how many homes in each NJ, NY and MA county were built before 1980, 1960 and 1940.

@@ -8,11 +8,11 @@ canonical: https://leadpaintroster.com/rrp-vs-lead-abatement/
 
 Reviewed by Lead Paint Roster staff
 
-Last updated 2026-10-31. Checked against the official sources listed at the end of this page. General information, not legal advice. Rules change, so confirm details with the agency named.
+Last updated 2026-12-25. Checked against the official sources listed at the end of this page. General information, not legal advice. Rules change, so confirm details with the agency named.
 
-Lead abatement is work designed to permanently eliminate lead-based paint hazards, often ordered by a government agency. RRP is ordinary renovation, repair or painting in a pre-1978 home that happens to disturb paint. They are separate EPA programs with different certifications: an RRP-certified renovator is not licensed to do abatement.
+**Quick answer:** Lead abatement is work designed to permanently eliminate lead-based paint hazards, often ordered by a government agency. RRP is ordinary renovation, repair or painting in a pre-1978 home that happens to disturb paint. They are separate EPA programs with different certifications: an RRP-certified renovator is not licensed to do abatement. For ordinary renovation or repainting in a pre-1978 home, hire an EPA lead-safe certified (RRP) firm; for a government order, a lead-poisoned child, or lead hazards you want permanently gone, hire a certified abatement firm.
 
-At a glance
+**At a glance**
 
 * Abatement: permanently addresses lead hazards, by removal, sealing or enclosure ([EPA](https://www.epa.gov/lead/lead-abatement-inspection-and-risk-assessment)).
 * RRP: renovation that disturbs paint in pre-1978 homes, childcare facilities and preschools. Not designed to address lead hazards ([EPA](https://www.epa.gov/lead/lead-abatement-versus-lead-rrp)).
@@ -20,18 +20,9 @@ At a glance
 * Abatement: occupants must be out. RRP: occupants stay out of the work area, and the firm hands out the Renovate Right pamphlet.
 * EPA firm certification fees: $300 renovation, $550 lead-based paint activities or combined. Good for 5 years ([EPA](https://www.epa.gov/lead/renovation-repair-and-painting-program-firm-certification)).
 
-On this page
-
-1. [Side-by-side comparison](#side-by-side-comparison)
-2. [What is lead abatement?](#what-is-lead-abatement)
-3. [What is RRP?](#what-is-rrp)
-4. [RRP firm certification and fees](#rrp-firm-certification-and-fees)
-5. [Which one does my job need?](#which-one-does-my-job-need)
-6. [State and city rules](#state-and-city-rules)
-7. [Frequently asked questions](#frequently-asked-questions)
-8. [Sources](#sources)
-
 ## Side-by-side comparison
+
+Abatement is designed to permanently address lead-based paint hazards. RRP covers renovation, repair or painting that disturbs paint in pre-1978 homes and is not designed to address lead hazards.
 
 |  | Lead abatement | RRP (renovation, repair, painting) |
 | --- | --- | --- |
@@ -40,8 +31,9 @@ On this page
 | Certification | Certified abatement workers and supervisors; certified lead-based paint activities firm | Certified renovator; certified RRP firm |
 | Occupants | Must be out of the home | Not required to leave, but should not be in the work area |
 | Paperwork | Ends with clearance testing and an abatement report | Firm gives the Renovate Right pamphlet before work starts |
+| EPA firm certification fee | $550 for lead-based paint activities (abatement, inspection, risk assessment) | $300 for a renovation firm; $550 for combined renovation and lead-based paint activities |
 
-Based on [EPA: Lead abatement versus lead RRP](https://www.epa.gov/lead/lead-abatement-versus-lead-rrp) and [the 2024 EPA rule](https://www.federalregister.gov/documents/2024/11/12/2024-25070/reconsideration-of-the-dust-lead-hazard-standards-and-dust-lead-post-abatement-clearance-levels).
+Based on [EPA: Lead abatement versus lead RRP](https://www.epa.gov/lead/lead-abatement-versus-lead-rrp), [EPA: RRP firm certification and fees](https://www.epa.gov/lead/renovation-repair-and-painting-program-firm-certification) and [the 2024 EPA rule](https://www.federalregister.gov/documents/2024/11/12/2024-25070/reconsideration-of-the-dust-lead-hazard-standards-and-dust-lead-post-abatement-clearance-levels).
 
 ## What is lead abatement?
 
@@ -75,9 +67,11 @@ Certification is good for 5 years. Apply to recertify at least 90 days before it
 
 ## Which one does my job need?
 
+Match the job to the certification: renovation that disturbs paint needs an RRP firm, while permanently removing lead hazards needs an abatement firm.
+
 * **Ordinary renovation or repainting** in a pre-1978 home: an EPA lead-safe certified (RRP) firm.
 * **A government order, a lead-poisoned child, or you want lead hazards permanently gone:** a certified abatement firm.
-* **Not sure what is there:** start with an inspection or risk assessment.
+* **Not sure what is there:** start with an inspection or risk assessment. See [lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/).
 
 Some jobs need both certifications ([NYC HPD](https://www.nyc.gov/site/hpd/services-and-information/safe-work-practices.page)).
 
@@ -87,27 +81,52 @@ Some jobs need both certifications ([NYC HPD](https://www.nyc.gov/site/hpd/servi
 * **New York City:** work done because of violations or city orders requires an EPA-certified abatement firm, and dust sampling afterward by an independent certified inspector or risk assessor ([NYC HPD](https://www.nyc.gov/site/hpd/services-and-information/safe-work-practices.page)). See [Local Law 1](https://leadpaintroster.com/nyc-local-law-1-lead-paint/).
 * **Massachusetts:** deleading must be done by a trained and licensed person, though owners can do some tasks after training ([Mass.gov](https://www.mass.gov/info-details/learn-about-massachusetts-lead-law)). See the [Massachusetts Lead Law](https://leadpaintroster.com/massachusetts-lead-law/).
 
-Compare certified firms in [New Jersey](https://leadpaintroster.com/nj/), [New York](https://leadpaintroster.com/ny/) and [Massachusetts](https://leadpaintroster.com/ma/).
+## Where can I find a certified lead paint pro near me?
 
-[Get free quotes](https://leadpaintroster.com/quotes/) One request to up to 3 certified pros near you.
+Compare certified firms in [New Jersey](https://leadpaintroster.com/nj/), [New York](https://leadpaintroster.com/ny/) and [Massachusetts](https://leadpaintroster.com/ma/). Every listing shows its licence numbers and links the official source list.
+
+[Get free quotes](https://leadpaintroster.com/quotes/)
+
+We connect you with up to 3 nearby EPA-certified firms. They contact you directly.
+
+## Related guides
+
+- [All guides](https://leadpaintroster.com/guides/): every Lead Paint Roster guide, including local hiring guides.
+- [Lead paint inspection and abatement cost](https://leadpaintroster.com/lead-inspection-cost/): national inspection and removal ranges, what drives cost, and an estimate tool.
+- [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): which test finds lead paint and which finds lead hazards.
+- [Lead clearance testing](https://leadpaintroster.com/lead-clearance-testing/): the final dust-wipe check after abatement, and current EPA clearance levels.
+- [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): what an inspection checks, how testing works, and home test kits vs certified pros.
+- [Lead paint rules by state](https://leadpaintroster.com/lead-paint-rules-by-state/): landlord lead rules in New Jersey, New York City and Massachusetts.
 
 ## Frequently asked questions
 
-**Can an RRP-certified contractor do lead abatement?**
+### What is the difference between RRP and lead abatement?
+
+Lead abatement is work designed to permanently eliminate lead-based paint hazards, often ordered by a government agency. RRP is ordinary renovation, repair or painting in a pre-1978 home that happens to disturb paint, and it is not designed to address lead hazards. They are separate EPA programs with different certifications.
+
+### Can an RRP-certified contractor do lead abatement?
 
 No. EPA treats abatement and RRP as separate programs with different certifications. Abatement requires certified abatement workers and supervisors and a certified lead-based paint activities firm.
 
-**Does the RRP rule apply to DIY work on my own home?**
+### Which one does my job need?
+
+Ordinary renovation or repainting in a pre-1978 home calls for an EPA lead-safe certified (RRP) firm. A government order, a lead-poisoned child, or wanting lead hazards permanently gone calls for a certified abatement firm. If you are not sure what is there, start with an inspection or risk assessment. Some jobs need both certifications.
+
+### Do occupants have to leave during abatement or RRP work?
+
+During abatement, occupants must be out of the home. During RRP work, occupants are not required to leave, but they should not be in the work area, and the firm gives the Renovate Right pamphlet before work starts.
+
+### Does the RRP rule apply to DIY work on my own home?
 
 Generally no, unless you rent out all or part of the home, run a childcare center there, or renovate homes to sell for profit.
 
-**How much does EPA RRP firm certification cost?**
+### Is painting over lead paint abatement?
 
-$300 for a renovation firm, and $550 for lead-based paint activities or combined certification. It lasts 5 years.
+No. EPA says painting over lead paint hazards with regular paint will not permanently address them. Abatement methods include removing, sealing or enclosing lead-based paint with special materials.
 
-**Is painting over lead paint abatement?**
+### How much does EPA RRP firm certification cost?
 
-No. EPA says painting over lead paint hazards with regular paint will not permanently address them.
+EPA charges $300 for a renovation firm certification, and $550 for lead-based paint activities or combined certification. Certification is good for 5 years. These are EPA's fees for firms; states that run their own programs set their own.
 
 ## Sources
 
@@ -121,4 +140,4 @@ No. EPA says painting over lead paint hazards with regular paint will not perman
 * [NJ DCA: Lead-Based Paint in Rental Dwellings guide (PDF, rev. Sept 7, 2022)](https://www.nj.gov/dca/codes/publications/pdf_lead/lead_based_paint_guide_rental_dwellings.pdf) (NJ certification roles)
 * [Mass.gov (CLPPP): Learn about Massachusetts Lead Law](https://www.mass.gov/info-details/learn-about-massachusetts-lead-law) (MA licensed deleading)
 
-Sources opened and checked 2026-10-31. General information, not legal advice. Lead Paint Roster is not affiliated with any agency. Spotted something out of date? [Tell us](https://leadpaintroster.com/contact/).
+Sources checked 2026-12-25. General information, not legal advice. Lead Paint Roster is not affiliated with any agency. Spotted something out of date? [Tell us](https://leadpaintroster.com/contact/).

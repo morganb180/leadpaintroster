@@ -14,7 +14,7 @@ Lead Paint Roster is for landlords, tenants, buyers and parents who need a certi
 
 ## Guides
 - [All guides](https://leadpaintroster.com/guides/): topic guides plus 87 local hiring guides
-- [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/)
+- [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): side-by-side comparison of a lead-based paint inspection (finds lead-based paint and where it is) and a risk assessment (finds lead hazards from paint, dust or soil and what actions to take), which one you need, who can do them, cost and 7 FAQs
 - [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/): national HomeAdvisor ranges: lead paint inspection $239-$437 (about $338), removal/abatement $1,478-$5,520 (about $3,499); what drives cost (inspection vs. risk assessment vs. dust-wipe clearance, XRF vs. lab samples, home size and age), an estimate tool and 7 FAQs
 - [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/)
 - [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
@@ -25,7 +25,7 @@ Lead Paint Roster is for landlords, tenants, buyers and parents who need a certi
 - [Massachusetts Lead Law](https://leadpaintroster.com/massachusetts-lead-law/)
 - [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/)
 - [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/): what sellers and landlords of most pre-1978 homes must give buyers and renters before signing (EPA pamphlet, known lead paint and hazards, records, Lead Warning Statement), the buyer's 10-day inspection period, exemptions, 3-year record keeping and penalties
-- [RRP vs abatement](https://leadpaintroster.com/rrp-vs-lead-abatement/)
+- [RRP vs abatement](https://leadpaintroster.com/rrp-vs-lead-abatement/): how EPA renovation (RRP) work differs from lead abatement, side-by-side comparison of purpose, certification, occupants, paperwork and EPA firm fees, which one your job needs, NJ, NYC and MA notes, and 7 FAQs
 - [Lead clearance testing](https://leadpaintroster.com/lead-clearance-testing/)
 - [NJ lead-safe vs lead-free](https://leadpaintroster.com/nj-lead-safe-vs-lead-free-certificate/)
 - [Pre-1978 housing by county](https://leadpaintroster.com/pre-1978-housing-by-county/)
