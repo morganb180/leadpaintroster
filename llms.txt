@@ -1,13 +1,13 @@
 # Lead Paint Roster
 
-> Lead Paint Roster is a free directory of certified lead-based paint inspectors, risk assessors and abatement firms in New Jersey, New York and Massachusetts, built from NJ DCA, US EPA and Massachusetts licence records.
+> Lead Paint Roster is a free directory of certified lead-based paint inspectors, risk assessors and abatement firms in New Jersey, New York and Massachusetts, built from NJ DCA, US EPA and Massachusetts license records.
 
 Lead Paint Roster is for landlords, tenants, buyers and parents who need a certified lead inspector, risk assessor or abatement contractor. Listings come from NJ DCA certified contractor lists, the US EPA lead-based paint firm locator (New York) and the Massachusetts licensed lead inspector list, retrieved 2026-10-12. Every page has a Markdown version: replace the trailing slash with `.md` (home: https://leadpaintroster.com/index.md).
 
 ## States
-- [New Jersey](https://leadpaintroster.com/nj/): New Jersey Department of Community Affairs licence records
-- [New York](https://leadpaintroster.com/ny/): US Environmental Protection Agency licence records
-- [Massachusetts](https://leadpaintroster.com/ma/): Commonwealth of Massachusetts (licensed private lead inspector list) licence records
+- [New Jersey](https://leadpaintroster.com/nj/): New Jersey Department of Community Affairs license records
+- [New York](https://leadpaintroster.com/ny/): US Environmental Protection Agency license records
+- [Massachusetts](https://leadpaintroster.com/ma/): Commonwealth of Massachusetts (licensed private lead inspector list) license records
 
 ## Listings
 - [All listed pros A-Z](https://leadpaintroster.com/firms/): every listed firm and individual with a profile page
@@ -16,21 +16,21 @@ Lead Paint Roster is for landlords, tenants, buyers and parents who need a certi
 - [All guides](https://leadpaintroster.com/guides/): topic guides plus 87 local hiring guides
 - [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): an inspection finds lead-based paint and where it is, a risk assessment finds current hazards from paint, dust or soil and what to do about them; side-by-side table and which to choose when buying, renovating or renting out
 - [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/): a lead paint inspection typically costs $239–$437 (about $338 average) and lead paint removal $1,478–$5,520 (about $3,499 average), per HomeAdvisor; estimator, what each service covers, and what changes the price
-- [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/)
-- [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
+- [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/): what New Jersey, New York City, New York State and Massachusetts require of landlords and owners, and who certifies inspectors in each
+- [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/): what to check and ask before you hire a certified lead inspector or risk assessor
 - [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): how a lead paint inspection works; XRF, paint chip and kit testing, what the report tells you, why home test kits fall short, when to get an inspection, and typical cost ($239–$437, HomeAdvisor)
-- [What is lead paint](https://leadpaintroster.com/what-is-lead-paint/)
-- [NJ rental lead inspection law](https://leadpaintroster.com/nj-lead-paint-inspection-law/)
-- [NYC Local Law 1](https://leadpaintroster.com/nyc-local-law-1-lead-paint/)
-- [Massachusetts Lead Law](https://leadpaintroster.com/massachusetts-lead-law/)
-- [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/)
+- [What is lead paint](https://leadpaintroster.com/what-is-lead-paint/): which homes have lead paint, when it becomes a hazard, health effects, how to test and how to lower the risk
+- [NJ rental lead inspection law](https://leadpaintroster.com/nj-lead-paint-inspection-law/): which NJ rentals need lead inspections, when, how they're done, the $20 state fee, lead-safe certificates and penalties up to $1,000 a week
+- [NYC Local Law 1](https://leadpaintroster.com/nyc-local-law-1-lead-paint/): covered buildings, annual notice dates, the XRF testing requirement, turnover work, the July 2027 deadline for homes with a child under 6, and penalties
+- [Massachusetts Lead Law](https://leadpaintroster.com/massachusetts-lead-law/): when deleading is required, the two ways to comply, what sellers and landlords must do, and the tax credit of up to $3,000 per unit
+- [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/): grants, loans, tax credits and free testing in New Jersey, New York City, New York State and Massachusetts, with who qualifies and how to apply
 - [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/): sellers and landlords of most pre-1978 homes must disclose known lead paint, records and the EPA pamphlet before signing; how the buyer's 10-day testing window works, exemptions, penalties, and MA, NJ and NYC rules
 - [RRP vs abatement](https://leadpaintroster.com/rrp-vs-lead-abatement/): abatement permanently addresses lead paint hazards, RRP is ordinary renovation that disturbs old paint; how they compare, which contractor your job needs, when RRP rules apply, EPA firm fees, and NJ, NYC and MA rules
-- [Lead clearance testing](https://leadpaintroster.com/lead-clearance-testing/)
-- [NJ lead-safe vs lead-free](https://leadpaintroster.com/nj-lead-safe-vs-lead-free-certificate/)
-- [Pre-1978 housing by county](https://leadpaintroster.com/pre-1978-housing-by-county/)
+- [Lead clearance testing](https://leadpaintroster.com/lead-clearance-testing/): EPA's 2026 dust limits (5, 40 and 100 µg/ft²), the steps of a clearance exam, who can do it and what happens after a fail
+- [NJ lead-safe vs lead-free](https://leadpaintroster.com/nj-lead-safe-vs-lead-free-certificate/): lead-safe means no hazards found today and lasts 2 years; lead-free means no lead paint or abated and ends periodic inspections; how to get each
+- [Pre-1978 housing by county](https://leadpaintroster.com/pre-1978-housing-by-county/): share of homes built before 1980, 1960 and 1940 in every New Jersey, New York and Massachusetts county, from Census ACS 2020–2024
 - [How to get quotes](https://leadpaintroster.com/quotes/): find 2-3 licensed pros near you and what to ask
-- [Lead paint licence data by county](https://leadpaintroster.com/lead-paint-licence-data/): 1,952 listings by county, firm vs individual, CSV
+- [Lead paint license data by county](https://leadpaintroster.com/lead-paint-licence-data/): 1,952 listings by county, service and credential expiry, with a CSV
 
 ## For professionals
 - [For professionals](https://leadpaintroster.com/for-pros/): free listings and planned advertising
