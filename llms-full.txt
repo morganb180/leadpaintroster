@@ -14,18 +14,18 @@ Lead Paint Roster is for landlords, tenants, buyers and parents who need a certi
 
 ## Guides
 - [All guides](https://leadpaintroster.com/guides/): topic guides plus 87 local hiring guides
-- [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): side-by-side comparison of a lead-based paint inspection (finds lead-based paint and where it is) and a risk assessment (finds lead hazards from paint, dust or soil and what actions to take), which one you need, who can do them, cost and 7 FAQs
-- [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/): national HomeAdvisor ranges: lead paint inspection $239-$437 (about $338), removal/abatement $1,478-$5,520 (about $3,499); what drives cost (inspection vs. risk assessment vs. dust-wipe clearance, XRF vs. lab samples, home size and age), an estimate tool and 7 FAQs
+- [Lead inspection vs risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/): an inspection finds lead-based paint and where it is, a risk assessment finds current hazards from paint, dust or soil and what to do about them; side-by-side table and which to choose when buying, renovating or renting out
+- [Lead inspection & abatement cost + estimate tool](https://leadpaintroster.com/lead-inspection-cost/): a lead paint inspection typically costs $239–$437 (about $338 average) and lead paint removal $1,478–$5,520 (about $3,499 average), per HomeAdvisor; estimator, what each service covers, and what changes the price
 - [Landlord lead rules: NJ, NYC, MA](https://leadpaintroster.com/lead-paint-rules-by-state/)
 - [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
-- [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): what an inspection checks, testing methods, home test kits vs certified pros, cost
+- [Lead paint inspection](https://leadpaintroster.com/lead-paint-inspection/): how a lead paint inspection works; XRF, paint chip and kit testing, what the report tells you, why home test kits fall short, when to get an inspection, and typical cost ($239–$437, HomeAdvisor)
 - [What is lead paint](https://leadpaintroster.com/what-is-lead-paint/)
 - [NJ rental lead inspection law](https://leadpaintroster.com/nj-lead-paint-inspection-law/)
 - [NYC Local Law 1](https://leadpaintroster.com/nyc-local-law-1-lead-paint/)
 - [Massachusetts Lead Law](https://leadpaintroster.com/massachusetts-lead-law/)
 - [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/)
-- [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/): what sellers and landlords of most pre-1978 homes must give buyers and renters before signing (EPA pamphlet, known lead paint and hazards, records, Lead Warning Statement), the buyer's 10-day inspection period, exemptions, 3-year record keeping and penalties
-- [RRP vs abatement](https://leadpaintroster.com/rrp-vs-lead-abatement/): how EPA renovation (RRP) work differs from lead abatement, side-by-side comparison of purpose, certification, occupants, paperwork and EPA firm fees, which one your job needs, NJ, NYC and MA notes, and 7 FAQs
+- [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/): sellers and landlords of most pre-1978 homes must disclose known lead paint, records and the EPA pamphlet before signing; how the buyer's 10-day testing window works, exemptions, penalties, and MA, NJ and NYC rules
+- [RRP vs abatement](https://leadpaintroster.com/rrp-vs-lead-abatement/): abatement permanently addresses lead paint hazards, RRP is ordinary renovation that disturbs old paint; how they compare, which contractor your job needs, when RRP rules apply, EPA firm fees, and NJ, NYC and MA rules
 - [Lead clearance testing](https://leadpaintroster.com/lead-clearance-testing/)
 - [NJ lead-safe vs lead-free](https://leadpaintroster.com/nj-lead-safe-vs-lead-free-certificate/)
 - [Pre-1978 housing by county](https://leadpaintroster.com/pre-1978-housing-by-county/)
