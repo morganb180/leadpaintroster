@@ -1,103 +1,47 @@
 ---
 title: "How to Hire a Lead Paint Inspector in Auburn, NY"
-description: "Auburn, NY lead paint guide: 1 certified inspection firms nearby, how to verify, questions to ask, typical costs and local rules."
+description: "Auburn, NY has 4 EPA-certified lead paint listings: 1 for inspection or risk assessment and 3 for abatement. See who they are, how to check them and what it costs."
 canonical: https://leadpaintroster.com/ny/city/auburn/guide/
 ---
 
-[Home](https://leadpaintroster.com/) › [New York](https://leadpaintroster.com/ny/) › [Auburn](https://leadpaintroster.com/ny/city/auburn/) › Guide
+# Hiring a lead inspector in Auburn, NY
 
-# How to hire a certified lead inspector in Auburn, NY
+Auburn has **4 EPA-certified lead listings**: 1 for inspection or risk assessment and 3 for abatement.
 
-Reviewed by Lead Paint Roster staff
+Updated Dec 25, 2026
 
-**Quick answer:** To hire a lead inspector in Auburn, NY: check the firm in the official EPA list, ask for the firm's certification number and the inspector's own credential in writing, and decide whether you need an inspection or a risk assessment. Lead Paint Roster lists 4 listings with a Auburn address (1 inspection/risk-assessment, 3 abatement) and 0 more in Cayuga County. A national cost guide on this page puts a lead paint inspection at $239-$437.
+## Certified firms in Auburn
 
-4 listings give an address in Auburn: 1 inspection/risk-assessment and 3 abatement. Another 0 are elsewhere in Cayuga County.
+| Name | Certified for | Expires |
+| --- | --- | --- |
+| [Beardsley Design Assoc Architecture, Engineering & Landscape Architecture, D.P.C](https://leadpaintroster.com/firms/beardsley-design-assoc-architecture-engineering-landscape-ar-ny0125/) | Inspection | Dec 14, 2026 |
+| [Bell & Son Contracting, LLC](https://leadpaintroster.com/firms/bell-son-contracting-llc-ny0823/) | Abatement | Apr 7, 2029 |
+| [Delta Contracting and Design Inc](https://leadpaintroster.com/firms/delta-contracting-and-design-inc-ny0940/) | Abatement | Feb 4, 2028 |
 
-[Get quotes](https://leadpaintroster.com/quotes/?city=auburn&st=ny) [All Auburn listings](https://leadpaintroster.com/ny/city/auburn/)
+3 of 4 Auburn listings from [EPA](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved October 12, 2026. [See them all](https://leadpaintroster.com/ny/city/auburn/). A date that has passed may have been renewed since, so check it.
 
-## How much does a lead paint inspection cost in Auburn?
+## How to hire
 
-A national HomeAdvisor guide puts a lead paint inspection at $239-$437 (about $338 on average) and lead paint removal at $1,478-$5,520 (about $3,499). Lead Paint Roster has no Auburn-specific prices, so get written quotes.
+1. **Pick the test.** An inspection finds where lead paint is. A risk assessment tells you whether it's a hazard now. [Compare them](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/).
+2. **Check two credentials:** the firm's, on [EPA's list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), and the inspector's own.
+3. **Ask how they test:** XRF analyzer, paint chips or dust wipes.
+4. **Keep the jobs separate.** Whoever tests, or clears the work afterward, should be independent of the abatement company.
 
-| Item | Typical range (national) |
-| --- | --- |
-| Lead paint inspection | $239-$437, average about $338 ([HomeAdvisor lead paint inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-toxic-lead/)) |
-| Lead paint removal / abatement | $1,478-$5,520, average about $3,499 ([HomeAdvisor lead paint removal cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-toxic-lead/)) |
+## Rules to know
 
-National figures, not local quotes. Large homes and multi-unit buildings cost more. Try the [estimate tool](https://leadpaintroster.com/lead-inspection-cost/).
+- **Selling or renting out a home?** If it was built before 1978, you usually have to [disclose known lead paint](https://leadpaintroster.com/lead-paint-disclosure/) first.
+- **Hiring a tester?** In homes built before 1978, inspections and risk assessments must be done by EPA-certified people working for an EPA-certified firm. New York State [leaves certification to EPA](https://www.epa.gov/lead).
 
-## How do I verify a lead inspector's certification in Auburn?
+## What it costs
 
-Look the firm up in the official EPA list, then ask for the firm's certification number and the individual inspector's own credential in writing. Our copy of the list was retrieved 2026-10-12.
+Nationally, [an inspection](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-toxic-lead/) runs $239–$437 and [removal](https://www.homeadvisor.com/cost/environmental-safety/remove-toxic-lead/) runs $1,478–$5,520, according to HomeAdvisor. Large homes and multi-unit buildings cost more. We don't have prices for Auburn, so compare written quotes. You can also [estimate your total](https://leadpaintroster.com/lead-inspection-cost/#estimate).
 
-1. Check the firm or person in the official list ([US Environmental Protection Agency](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search)). Ours was retrieved 2026-10-12, so confirm the certification is still current.
-2. Ask for the certification or licence number in writing, plus the individual inspector's own credential.
-3. Decide what you need first: an [inspection or a risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/).
-4. For abatement, use a certified abatement contractor, and have someone independent do the clearance test.
+**Need a lead pro in Auburn?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://leadpaintroster.com/quotes/?city=auburn&st=ny)
 
-## Which certified lead pros are based in Auburn?
+## Related guides
 
-Lead Paint Roster lists 4 listings with an address in Auburn: 1 inspection/risk-assessment and 3 abatement.
+- [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
+- [What a lead paint inspection covers](https://leadpaintroster.com/lead-paint-inspection/)
+- [What is lead paint?](https://leadpaintroster.com/what-is-lead-paint/)
 
-✔ EPA-certified firm Lead inspection / evaluation
-
-### Beardsley Design Assoc Architecture, Engineering & Landscape Architecture, D.P.C
-
-Licensed firm
-
-64 S St, Auburn, NY  
-EPA Lead-Based Paint Activities firm: Evaluation (inspection, risk assessment, clearance) #LBP-1746-3 (exp. 2026-12-14)  
-Source: [EPA list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NY0125)
-
-✔ EPA-certified firm Lead abatement
-
-### Bell & Son Contracting, LLC
-
-Licensed firm
-
-7055 Basswood Rd, Auburn, NY  
-EPA Lead-Based Paint Activities firm: Abatement #LBP-F329644-1 (exp. 2029-04-07)  
-Source: [EPA list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NY0823)
-
-✔ EPA-certified firm Lead abatement
-
-### Delta Contracting and Design Inc
-
-Licensed firm
-
-20 Fitch Ave, Auburn, NY  
-EPA Lead-Based Paint Activities firm: Abatement #LBP-F281845-1 (exp. 2028-02-04)  
-Source: [EPA list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NY0940)
-
-## What should I ask a lead inspector in Auburn before hiring?
-
-* Will the report meet the requirements of the local rental-inspection or lead law?
-* How soon will I get the written report and any lead-safe certificate?
-* If hazards are found, can you do clearance testing after the repairs?
-* Are you independent of the abatement contractor?
-* What is your firm certification number, and who will do the inspection (their individual credential)?
-* Will you do a full inspection (surface by surface), a risk assessment, or both?
-
-## What are New York's lead paint rules?
-
-* New York State does not run its own lead-based paint activities certification. EPA certifies firms and individuals there, and EPA's locator is the official lookup.
-* In New York City, Local Law 1 of 2004 places lead-paint duties on landlords of older multiple dwellings where young children live. NYC HPD explains the current inspection and XRF-testing requirements.
-* Lead-based paint inspections and risk assessments in pre-1978 housing must be done by EPA-certified inspectors or risk assessors working for an EPA-certified firm.
-
-Sources: [EPA lead-based paint program](https://www.epa.gov/lead), [NYC HPD lead-based paint](https://www.nyc.gov/site/hpd/services-and-information/lead-based-paint.page). Plain-language summary, not legal advice. Confirm with the agency.
-
-**Related guides:** [What is lead paint](https://leadpaintroster.com/what-is-lead-paint/) · [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/) · [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/)
-
-## Frequently asked questions
-
-**How do I find a certified lead inspector in Auburn?**
-
-1 listing with inspection or risk-assessment credentials give an address in Auburn. Confirm any of them with EPA.
-
-**How much does a lead inspection cost in Auburn?**
-
-We don't have local prices. A national guide reports $239-$437 (average about $338).
+Sources are linked where they are used. General information, not legal advice.

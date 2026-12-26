@@ -1,113 +1,48 @@
 ---
 title: "How to Hire a Lead Paint Inspector in Troy, NY"
-description: "Troy, NY lead paint guide: 2 certified inspection firms nearby, how to verify, questions to ask, typical costs and local rules."
+description: "Troy, NY has 5 EPA-certified lead paint listings: 2 for inspection or risk assessment and 3 for abatement. See who they are, how to check them and what it costs."
 canonical: https://leadpaintroster.com/ny/city/troy/guide/
 ---
 
-[Home](https://leadpaintroster.com/) › [New York](https://leadpaintroster.com/ny/) › [Troy](https://leadpaintroster.com/ny/city/troy/) › Guide
+# Hiring a lead inspector in Troy, NY
 
-# How to hire a certified lead inspector in Troy, NY
+Troy has **5 EPA-certified lead listings**: 2 for inspection or risk assessment and 3 for abatement. Another 7 are elsewhere in Rensselaer County.
 
-Reviewed by Lead Paint Roster staff
+Updated Dec 25, 2026
 
-**Quick answer:** To hire a lead inspector in Troy, NY: check the firm in the official EPA list, ask for the firm's certification number and the inspector's own credential in writing, and decide whether you need an inspection or a risk assessment. Lead Paint Roster lists 5 listings with a Troy address (2 inspection/risk-assessment, 3 abatement) and 7 more in Rensselaer County. A national cost guide on this page puts a lead paint inspection at $239-$437.
+## Certified firms in Troy
 
-5 listings give an address in Troy: 2 inspection/risk-assessment and 3 abatement. Another 7 are elsewhere in Rensselaer County.
+| Name | Certified for | Expires |
+| --- | --- | --- |
+| [Integral Inspection](https://leadpaintroster.com/firms/integral-inspection-ny0335/) | Inspection | Nov 5, 2028 |
+| [Rensselaer County Department of Health](https://leadpaintroster.com/firms/rensselaer-county-department-of-health-ny0572/) | Inspection | Feb 22, 2028 |
+| [Atlantic Contracting & Specialties](https://leadpaintroster.com/firms/atlantic-contracting-specialties-ny0802/) | Abatement | Feb 16, 2027 |
+| [Frank J. Ryan & Sons, Inc.](https://leadpaintroster.com/firms/frank-j-ryan-sons-inc-ny1026/) | Abatement | May 4, 2032 |
 
-[Get quotes](https://leadpaintroster.com/quotes/?city=troy&st=ny) [All Troy listings](https://leadpaintroster.com/ny/city/troy/)
+4 of 5 Troy listings from [EPA](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved October 12, 2026. [See them all](https://leadpaintroster.com/ny/city/troy/).
 
-## What should I ask a lead inspector in Troy before hiring?
+## How to hire
 
-* Will you do a full inspection (surface by surface), a risk assessment, or both?
-* Will you use an XRF analyzer, paint chip samples, or dust wipes?
-* Will the report meet the requirements of the local rental-inspection or lead law?
-* How soon will I get the written report and any lead-safe certificate?
-* If hazards are found, can you do clearance testing after the repairs?
+1. **Pick the test.** An inspection finds where lead paint is. A risk assessment tells you whether it's a hazard now. [Compare them](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/).
+2. **Check two credentials:** the firm's, on [EPA's list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), and the inspector's own.
+3. **Ask how they test:** XRF analyzer, paint chips or dust wipes.
+4. **Keep the jobs separate.** Whoever tests, or clears the work afterward, should be independent of the abatement company.
 
-## What are New York's lead paint rules?
+## Rules to know
 
-* New York State does not run its own lead-based paint activities certification. EPA certifies firms and individuals there, and EPA's locator is the official lookup.
-* In New York City, Local Law 1 of 2004 places lead-paint duties on landlords of older multiple dwellings where young children live. NYC HPD explains the current inspection and XRF-testing requirements.
-* Lead-based paint inspections and risk assessments in pre-1978 housing must be done by EPA-certified inspectors or risk assessors working for an EPA-certified firm.
+- **Selling or renting out a home?** If it was built before 1978, you usually have to [disclose known lead paint](https://leadpaintroster.com/lead-paint-disclosure/) first.
+- **Hiring a tester?** In homes built before 1978, inspections and risk assessments must be done by EPA-certified people working for an EPA-certified firm. New York State [leaves certification to EPA](https://www.epa.gov/lead).
 
-Sources: [EPA lead-based paint program](https://www.epa.gov/lead), [NYC HPD lead-based paint](https://www.nyc.gov/site/hpd/services-and-information/lead-based-paint.page). Plain-language summary, not legal advice. Confirm with the agency.
+## What it costs
 
-**Related guides:** [What is lead paint](https://leadpaintroster.com/what-is-lead-paint/) · [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/) · [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/)
+Nationally, [an inspection](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-toxic-lead/) runs $239–$437 and [removal](https://www.homeadvisor.com/cost/environmental-safety/remove-toxic-lead/) runs $1,478–$5,520, according to HomeAdvisor. Large homes and multi-unit buildings cost more. We don't have prices for Troy, so compare written quotes. You can also [estimate your total](https://leadpaintroster.com/lead-inspection-cost/#estimate).
 
-## Which certified lead pros are based in Troy?
+**Need a lead pro in Troy?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://leadpaintroster.com/quotes/?city=troy&st=ny)
 
-Lead Paint Roster lists 5 listings with an address in Troy: 2 inspection/risk-assessment and 3 abatement.
+## Related guides
 
-✔ EPA-certified firm Lead inspection / evaluation
+- [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
+- [What a lead paint inspection covers](https://leadpaintroster.com/lead-paint-inspection/)
+- [What is lead paint?](https://leadpaintroster.com/what-is-lead-paint/)
 
-### Integral Inspection
-
-Licensed firm
-
-68 2nd St, Troy, NY  
-EPA Lead-Based Paint Activities firm: Evaluation (inspection, risk assessment, clearance) #LBP-F312674-1 (exp. 2028-11-05)  
-Source: [EPA list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NY0335)
-
-✔ EPA-certified firm Lead inspection / evaluation
-
-### Rensselaer County Department of Health
-
-Licensed firm
-
-1600 7th Ave, Troy, NY  
-EPA Lead-Based Paint Activities firm: Evaluation (inspection, risk assessment, clearance) #LBP-2482-3 (exp. 2028-02-22)  
-Source: [EPA list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NY0572)
-
-✔ EPA-certified firm Lead abatement
-
-### Atlantic Contracting & Specialties
-
-Licensed firm
-
-1 Harrison St, Troy, NY  
-EPA Lead-Based Paint Activities firm: Abatement #LBP-F259559-1 (exp. 2027-02-16)  
-Source: [EPA list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NY0802)
-
-✔ EPA-certified firm Lead abatement
-
-### Frank J. Ryan & Sons, Inc.
-
-Licensed firm
-
-295 1st St, Troy, NY  
-EPA Lead-Based Paint Activities firm: Abatement #LBP-33146-4 (exp. 2032-05-04)  
-Source: [EPA list](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NY1026)
-
-## How much does a lead paint inspection cost in Troy?
-
-A national HomeAdvisor guide puts a lead paint inspection at $239-$437 (about $338 on average) and lead paint removal at $1,478-$5,520 (about $3,499). Lead Paint Roster has no Troy-specific prices, so get written quotes.
-
-| Item | Typical range (national) |
-| --- | --- |
-| Lead paint inspection | $239-$437, average about $338 ([HomeAdvisor lead paint inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-toxic-lead/)) |
-| Lead paint removal / abatement | $1,478-$5,520, average about $3,499 ([HomeAdvisor lead paint removal cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-toxic-lead/)) |
-
-National figures, not local quotes. Large homes and multi-unit buildings cost more. Try the [estimate tool](https://leadpaintroster.com/lead-inspection-cost/).
-
-## How do I verify a lead inspector's certification in Troy?
-
-Look the firm up in the official EPA list, then ask for the firm's certification number and the individual inspector's own credential in writing. Our copy of the list was retrieved 2026-10-12.
-
-1. Check the firm or person in the official list ([US Environmental Protection Agency](https://cdxocsppapps.epa.gov/ocspp-oppt-lead/firm-location-search)). Ours was retrieved 2026-10-12, so confirm the certification is still current.
-2. Ask for the certification or licence number in writing, plus the individual inspector's own credential.
-3. Decide what you need first: an [inspection or a risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/).
-4. For abatement, use a certified abatement contractor, and have someone independent do the clearance test.
-
-## Frequently asked questions
-
-**How do I find a certified lead inspector in Troy?**
-
-2 listings with inspection or risk-assessment credentials give an address in Troy. Confirm any of them with EPA.
-
-**How much does a lead inspection cost in Troy?**
-
-We don't have local prices. A national guide reports $239-$437 (average about $338).
+Sources are linked where they are used. General information, not legal advice.

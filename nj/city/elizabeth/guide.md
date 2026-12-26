@@ -1,121 +1,49 @@
 ---
 title: "How to Hire a Lead Paint Inspector in Elizabeth, NJ"
-description: "Elizabeth, NJ lead paint guide: 3 certified inspection firms nearby, how to verify, questions to ask, typical costs and local rules."
+description: "Elizabeth, NJ has 5 state-certified lead paint listings: 3 for inspection or risk assessment and 3 for abatement, including 1 for both. See who they are, how to check them and what it costs."
 canonical: https://leadpaintroster.com/nj/city/elizabeth/guide/
 ---
 
-[Home](https://leadpaintroster.com/) › [New Jersey](https://leadpaintroster.com/nj/) › [Elizabeth](https://leadpaintroster.com/nj/city/elizabeth/) › Guide
+# Hiring a lead inspector in Elizabeth, NJ
 
-# How to hire a certified lead inspector in Elizabeth, NJ
+Elizabeth has **5 state-certified lead listings**: 3 for inspection or risk assessment and 3 for abatement, including 1 for both. Another 15 are elsewhere in Union County.
 
-Reviewed by Lead Paint Roster staff
+Updated Dec 25, 2026
 
-**Quick answer:** To hire a lead inspector in Elizabeth, NJ: check the firm in the official NJ DCA list, ask for the firm's certification number and the inspector's own credential in writing, and decide whether you need an inspection or a risk assessment. Lead Paint Roster lists 5 listings with a Elizabeth address (3 inspection/risk-assessment, 3 abatement) and 15 more in Union County. A national cost guide on this page puts a lead paint inspection at $239-$437.
+## Certified firms in Elizabeth
 
-5 listings give an address in Elizabeth: 3 inspection/risk-assessment and 3 abatement. Another 15 are elsewhere in Union County.
+| Name | Certified for | Expires |
+| --- | --- | --- |
+| [Abated, LLC](https://leadpaintroster.com/firms/abated-llc-nj0012/) | Both | Jun 22, 2028 |
+| [Cut Above Insp. & Testing, LLC](https://leadpaintroster.com/firms/cut-above-insp-testing-llc-nj0044/) | Inspection | Mar 31, 2027 |
+| [Pledge Environmental, LLC](https://leadpaintroster.com/firms/pledge-environmental-llc-nj0124/) | Inspection | Feb 28, 2027 |
+| [Lce Group LLC](https://leadpaintroster.com/firms/lce-group-llc-nj0227/) | Abatement | Mar 31, 2027 |
 
-[Get quotes](https://leadpaintroster.com/quotes/?city=elizabeth&st=nj) [All Elizabeth listings](https://leadpaintroster.com/nj/city/elizabeth/)
+4 of 5 Elizabeth listings from NJ DCA ([evaluation](https://www.nj.gov/dca/codes/publications/pdf_lead/ld_eval_contrs.pdf), [abatement](https://www.nj.gov/dca/codes/publications/pdf_lead/ld_abat_c.pdf)), retrieved October 12, 2026. [See them all](https://leadpaintroster.com/nj/city/elizabeth/).
 
-## What should I ask a lead inspector in Elizabeth before hiring?
+## How to hire
 
-* What is your firm certification number, and who will do the inspection (their individual credential)?
-* Will you do a full inspection (surface by surface), a risk assessment, or both?
-* Will you use an XRF analyzer, paint chip samples, or dust wipes?
-* Will the report meet the requirements of the local rental-inspection or lead law?
+1. **Pick the test.** An inspection finds where lead paint is. A risk assessment tells you whether it's a hazard now. [Compare them](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/).
+2. **Check two credentials:** the firm's, with [NJ DCA](https://www.nj.gov/dca/codes/offices/leadhazard_abatement.shtml) at (609) 633-6224, and the inspector's own.
+3. **Ask how they test:** XRF analyzer, paint chips or dust wipes.
+4. **Keep the jobs separate.** Whoever tests, or clears the work afterward, should be independent of the abatement company.
 
-## What are New Jersey's lead paint rules?
+## Rules to know
 
-* Municipalities must inspect, or have a certified lead evaluation contractor inspect, certain single-family, two-family and multiple rental dwellings for lead-based paint hazards every three years or at tenant turnover, unless there is a valid lead-safe certification. Owners and landlords may hire a certified lead evaluation contractor directly (NJ DCA).
-* DCA certifies lead evaluation and abatement contractors. NJDOH licenses the individual inspector/risk assessors, who must work for a DCA-certified contractor (NJDOH).
-* DCA asks you to confirm a contractor's certification at (609) 633-6224 before hiring.
+- **Renting out a home built before 1978?** Most need a lead inspection every 3 years or when a tenant moves out. [See the New Jersey law](https://leadpaintroster.com/nj-lead-paint-inspection-law/).
+- **Selling or renting out a home?** If it was built before 1978, you usually have to [disclose known lead paint](https://leadpaintroster.com/lead-paint-disclosure/) first.
+- **Hiring an inspector?** The state health department licenses the person, who must work for a DCA-certified firm.
 
-Sources: [NJ DCA lead-safe rental law (P.L.2021, c.182)](https://www.nj.gov/dca/codes/resources/leadpaint.shtml). Plain-language summary, not legal advice. Confirm with the agency.
+## What it costs
 
-**Related guides:** [NJ rental lead inspection law](https://leadpaintroster.com/nj-lead-paint-inspection-law/) · [NJ lead-safe vs lead-free](https://leadpaintroster.com/nj-lead-safe-vs-lead-free-certificate/) · [What is lead paint](https://leadpaintroster.com/what-is-lead-paint/) · [Lead paint disclosure](https://leadpaintroster.com/lead-paint-disclosure/) · [Lead paint assistance programs](https://leadpaintroster.com/lead-paint-assistance-programs/)
+Nationally, [an inspection](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-toxic-lead/) runs $239–$437 and [removal](https://www.homeadvisor.com/cost/environmental-safety/remove-toxic-lead/) runs $1,478–$5,520, according to HomeAdvisor. Large homes and multi-unit buildings cost more. We don't have prices for Elizabeth, so compare written quotes. You can also [estimate your total](https://leadpaintroster.com/lead-inspection-cost/#estimate).
 
-## Which certified lead pros are based in Elizabeth?
+**Need a lead pro in Elizabeth?** We connect you with up to 3 nearby certified firms. They contact you directly. [Get free quotes](https://leadpaintroster.com/quotes/?city=elizabeth&st=nj)
 
-Lead Paint Roster lists 5 listings with an address in Elizabeth: 3 inspection/risk-assessment and 3 abatement.
+## Related guides
 
-✔ Certified by NJ DCA Lead abatementLead inspection / evaluation
+- [How to hire a lead inspector](https://leadpaintroster.com/hiring-a-lead-inspector/)
+- [What a lead paint inspection covers](https://leadpaintroster.com/lead-paint-inspection/)
+- [Lead-safe vs lead-free certificates](https://leadpaintroster.com/nj-lead-safe-vs-lead-free-certificate/)
 
-### Abated, LLC
-
-Licensed firm
-
-111 Clark Pl, Elizabeth, NJ  
-Contact listed by NJ DCA: Ryan J. Passos
-
-NJ DCA Lead Evaluation Contractor - Residential/public buildings (RS/PB) #00806 (exp. 2028-06-22)  
-NJ DCA Lead Abatement Contractor - Residential/public buildings (RS/PB) #00803 (exp. 2028-06-22)  
-Source: [NJ DCA list](https://www.nj.gov/dca/codes/publications/pdf_lead/ld_eval_contrs.pdf), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NJ0012)
-
-✔ Certified by NJ DCA Lead inspection / evaluation
-
-### Cut Above Insp. & Testing, LLC
-
-Licensed firm
-
-371 Johnson Ave, Apt C-7, Elizabeth, NJ  
-Contact listed by NJ DCA: Keri-Dean Scarlett
-
-NJ DCA Lead Evaluation Contractor - Residential/public buildings (RS/PB), Commercial buildings/steel structures (CB/SS) #00739 (exp. 2027-03-31)  
-Source: [NJ DCA list](https://www.nj.gov/dca/codes/publications/pdf_lead/ld_eval_contrs.pdf), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NJ0044)
-
-✔ Certified by NJ DCA Lead inspection / evaluation
-
-### Pledge Environmental, LLC
-
-Licensed firm
-
-648 Newark Ave, Elizabeth, NJ  
-Contact listed by NJ DCA: Saheed A. Adeyeri
-
-NJ DCA Lead Evaluation Contractor - Residential/public buildings (RS/PB) #00862 (exp. 2027-02-28)  
-Source: [NJ DCA list](https://www.nj.gov/dca/codes/publications/pdf_lead/ld_eval_contrs.pdf), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NJ0124)
-
-✔ Certified by NJ DCA Lead abatement
-
-### Lce Group LLC
-
-Licensed firm
-
-520 S Park St, Elizabeth, NJ  
-Contact listed by NJ DCA: Luiz de Oliveira
-
-NJ DCA Lead Abatement Contractor - Residential/public buildings (RS/PB), Commercial buildings/steel structures (CB/SS) #00682 (exp. 2027-03-31)  
-Source: [NJ DCA list](https://www.nj.gov/dca/codes/publications/pdf_lead/ld_abat_c.pdf), retrieved 2026-10-12  
-[Claim, correct or remove this listing](https://leadpaintroster.com/claim-listing/?id=NJ0227)
-
-## How much does a lead paint inspection cost in Elizabeth?
-
-A national HomeAdvisor guide puts a lead paint inspection at $239-$437 (about $338 on average) and lead paint removal at $1,478-$5,520 (about $3,499). Lead Paint Roster has no Elizabeth-specific prices, so get written quotes.
-
-| Item | Typical range (national) |
-| --- | --- |
-| Lead paint inspection | $239-$437, average about $338 ([HomeAdvisor lead paint inspection cost guide](https://www.homeadvisor.com/cost/environmental-safety/test-or-remove-toxic-lead/)) |
-| Lead paint removal / abatement | $1,478-$5,520, average about $3,499 ([HomeAdvisor lead paint removal cost guide](https://www.homeadvisor.com/cost/environmental-safety/remove-toxic-lead/)) |
-
-National figures, not local quotes. Large homes and multi-unit buildings cost more. Try the [estimate tool](https://leadpaintroster.com/lead-inspection-cost/).
-
-## How do I verify a lead inspector's certification in Elizabeth?
-
-Look the firm up in the official NJ DCA list, then ask for the firm's certification number and the individual inspector's own credential in writing. Our copy of the list was retrieved 2026-10-12.
-
-1. Check the firm or person in the official list ([New Jersey Department of Community Affairs](https://www.nj.gov/dca/codes/offices/leadhazard_abatement.shtml)). Ours was retrieved 2026-10-12, so confirm the certification is still current.
-2. Ask for the certification or licence number in writing, plus the individual inspector's own credential.
-3. Decide what you need first: an [inspection or a risk assessment](https://leadpaintroster.com/lead-inspection-vs-risk-assessment/).
-4. For abatement, use a certified abatement contractor, and have someone independent do the clearance test.
-
-## Frequently asked questions
-
-**How do I find a certified lead inspector in Elizabeth?**
-
-3 listings with inspection or risk-assessment credentials give an address in Elizabeth. Confirm any of them with NJ DCA.
-
-**How much does a lead inspection cost in Elizabeth?**
-
-We don't have local prices. A national guide reports $239-$437 (average about $338).
+Sources are linked where they are used. General information, not legal advice.
